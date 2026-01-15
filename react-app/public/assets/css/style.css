@@ -1,0 +1,467 @@
+:root {
+    --primary-orange: #fdbe33;
+    --primary-black: #030f27;
+    --text-color: #e2e5ed;
+    --font-text: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+    font-family: var(--font-text)
+}
+
+/*-------------------------------------------------------------------------------------------
+| IM Builder
+-------------------------------------------------------------------------------------------*/
+.btn-imBuilder {
+    color: #030f27 !important;
+    /* Texte sombre pour contraster avec le jaune */
+    background-color: #fdbe33 !important;
+    /* Couleur personnalisée */
+    border-color: #fdbe33 !important;
+    /* Bordure assortie */
+    transition: background-color 0.3s ease, color 0.3s ease !important;
+    /* Animation douce */
+}
+
+.btn-imBuilder:hover {
+    color: #fdbe33 !important;
+    /* Texte jaune pour l'effet hover */
+    background-color: #030f27 !important;
+    /* Fond sombre pour contraster */
+    border-color: #030f27 !important;
+    /* Bordure sombre assortie */
+}
+
+.bg-imBuilder {
+    background-color: var(--primary-black) !important;
+}
+
+.text-imBuilder {
+    color: var(--primary-black) !important;
+}
+
+/*-------------------------------------------------------------------------------------------
+| Navbar
+-------------------------------------------------------------------------------------------*/
+/* Couleur du fond de la navbar */
+.navbar {
+    background-color: #030f27;
+}
+
+/* Couleur des liens du menu */
+.navbar-nav .nav-link {
+    color: #ffffff;
+    font-weight: bold;
+    transition: color 0.3s, background-color 0.3s;
+    font-family: var(--font-text);
+    text-transform: uppercase;
+}
+
+/* Hover et active des liens */
+.navbar-nav .nav-link:hover {
+    color: #fdbe33;
+    border-radius: 5px;
+}
+
+.active {
+    color: #fdbe33 !important;
+}
+
+/* Espacement pour les éléments */
+.navbar-brand {
+    font-weight: bold;
+    color: #fdbe33;
+}
+
+.navbar-brand:hover {
+    color: #ffffff;
+}
+
+/*-------------------------------------------------------------------------------------------
+| Footer
+-------------------------------------------------------------------------------------------*/
+.footermenu:hover {
+    color: var(--primary-orange) !important;
+}
+
+/*-------------------------------------------------------------------------------------------
+| BLoc 1
+-------------------------------------------------------------------------------------------*/
+.carousel-item {
+    position: relative;
+}
+
+.carousel-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Fond noir avec opacité */
+    z-index: 1;
+    /* Mettre l'overlay devant l'image */
+}
+
+.carousel-item img {
+    position: relative;
+    z-index: 0;
+    /* Image en arrière-plan */
+}
+
+.carousel-caption {
+    z-index: 2;
+    /* Texte au-dessus de l'overlay */
+}
+
+/*-------------------------------------------------------------------------------------------
+| BLoc 2
+-------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------------------------------------------
+| BLoc 3
+-------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------------------------------------------
+| BLoc 4
+-------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------------------------------------------
+| BLoc 5
+-------------------------------------------------------------------------------------------*/
+/* Styles pour l'overlay */
+.card {
+    position: relative;
+    overflow: hidden;
+}
+
+.card .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    z-index: 1;
+}
+
+.card:hover .overlay {
+    opacity: 1;
+}
+
+.card img {
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+.card-body {
+    position: relative;
+    z-index: 2;
+}
+
+.card-body h5 {
+    margin-bottom: 10px;
+}
+
+/*-------------------------------------------------------------------------------------------
+| BLoc 6
+-------------------------------------------------------------------------------------------*/
+.video-section {
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    height: 50vh;
+    /* Hauteur pleine page */
+}
+
+.video-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    /* Superposition noire avec transparence */
+    z-index: 1;
+}
+
+.btn-play {
+    position: relative;
+    z-index: 2;
+    background-color: #fdbe33;
+    /* Couleur jaune */
+    color: #030f27;
+    /* Couleur sombre */
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-play:hover {
+    background-color: #ffcc4d;
+    transform: scale(1.1);
+    /* Zoom au survol */
+}
+
+.modal-content {
+    background: none;
+    border: none;
+}
+
+/*-------------------------------------------------------------------------------------------
+| BLoc 7
+-------------------------------------------------------------------------------------------*/
+.team-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.team-img {
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover .team-img {
+    transform: scale(1.1);
+    /* Agrandit l'image au survol */
+}
+
+.team-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    /* Fond noir semi-transparent */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.team-card:hover .team-overlay {
+    opacity: 1;
+    /* Affiche l'overlay au survol */
+}
+
+.team-social-icons a {
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.team-social-icons a:hover {
+    transform: scale(1.2);
+    /* Agrandit les icônes au survol */
+}
+
+.team-card-body {
+    position: relative;
+    z-index: 1;
+    padding: 1rem;
+}
+
+.team-card-body:hover {
+    background-color: var(--primary-orange) !important;
+    color: var(--primary-black) !important;
+}
+
+/*-------------------------------------------------------------------------------------------
+| BLoc 8
+-------------------------------------------------------------------------------------------*/
+
+.faq-item {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.faq-question {
+    background-color: #f9f9f9;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.faq-question:hover {
+    background-color: var(--primary-orange);
+    /* Couleur survol */
+    color: var(--primary-black);
+    /* Texte survol */
+}
+
+.faq-icon {
+    font-size: 1.5rem;
+    color: var(--primary-orange);
+    transition: transform 0.3s ease;
+}
+
+.faq-icon:hover {
+    color: var(--primary-black);
+}
+
+.faq-answer {
+    background-color: #fff;
+    padding: 15px;
+    display: none;
+    /* Masqué par défaut */
+    color: #333;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+    /* Affiche la réponse */
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(45deg);
+    /* Icône passe de "+" à "x" */
+}
+
+/*-------------------------------------------------------------------------------------------
+| BLoc 9
+-------------------------------------------------------------------------------------------*/
+.testimonial-carousel-section {
+    background-color: var(--primary-black);
+    color: #ffffff;
+    padding: 50px 0;
+}
+
+.testimonial-img {
+    width: 120px;
+    height: 120px;
+    border: 3px solid var(--primary-orange);
+    padding: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.testimonial-feedback {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: var(--primary-orange);
+    border-radius: 50%;
+    padding: 10px;
+}
+
+/*-------------------------------------------------------------------------------------------
+| BLoc 10
+-------------------------------------------------------------------------------------------*/
+.blog-section {
+    background-color: #f9f9f9;
+}
+
+.blog-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.blog-image {
+    position: relative;
+}
+
+.blog-image img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.blog-card:hover .blog-image img {
+    transform: scale(1.1);
+}
+
+.blog-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.blog-card:hover .blog-overlay {
+    opacity: 1;
+}
+
+.blog-icon {
+    font-size: 2rem;
+    color: #fdbe33;
+    font-weight: bold;
+}
+
+.blog-content {
+    position: relative;
+    z-index: 1;
+}
+
+.blog-content h5 {
+    color: #fdbe33;
+}
+
+.blog-content p {
+    margin: 0;
+}
+
+/*-------------------------------------------------------------------------------------------
+|
+-------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------------------------------------------
+|
+-------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------------------------------------------
+|
+-------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------------------------------------------
+|
+-------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------------------------------------------
+|
+-------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------------------------------------------
+|
+-------------------------------------------------------------------------------------------*/
+
+/*-------------------------------------------------------------------------------------------
+|
+-------------------------------------------------------------------------------------------*/
