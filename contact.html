@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | BUILDER</title>
+    <!-- Liens CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/stylecontact.css">
+    <!-- Liens BOOTSRAP CSS -->
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Fav Icons -->
+    <link rel="shortcut icon" href="assets/images/favicon-16x16.png" type="image/x-icon">
+</head>
+<body>
+
+    <!-- Section NavBar -->
+    <section class="m-0 p-0">
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container py-2">
+                <!-- Logo -->
+                <a class="navbar-brand" href="#">IM BUILDER</a>
+                <!-- Bouton pour le menu mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link me-2 mb-2" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link me-2 mb-2" href="apropos.html">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link me-2 mb-2" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link me-2 mb-2" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active me-2 mb-2" href="contact.html">Contact</a>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <!-- BLoc 1 -->
+    <section style="background-color: #fdbe33; color: white;">
+        <div class="container-fluid py-5">
+          <div class="row text-center">
+            <div class="col">
+              <h1 class="about-title fw-bold">Contact</h1>
+              <hr class="about-underline mx-auto my-3">
+              <p>
+                <a href="index.html" class="text-decoration-none text-white text-uppercase">Accueil /</a> 
+                <span class="text-imBuilder fw-bold">Contact</span>
+              </p>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- BLoc 2 -->
+    <section class="bg-light">
+        <div class="container py-5">
+          <div class="row">
+            <!-- Colonne Informations -->
+            <div class="col-lg-6 col-md-12 mb-4">
+              <div class="info-box bg-imBuilder text-white p-4 rounded mb-3">
+                <h5 class="fw-bold text-warning">Localisation</h5>
+                <p>Hell-Ville, Nosy-Be, DIANA, MADAGASCAR</p>
+              </div>
+              <div class="info-box bg-imBuilder text-white p-4 rounded mb-3">
+                <h5 class="fw-bold text-warning">Téléphone</h5>
+                <p>+261 (32) 00 000 00</p>
+              </div>
+              <div class="info-box bg-imBuilder text-white p-4 rounded">
+                <h5 class="fw-bold text-warning">Email</h5>
+                <p>contact@islandmanager.com</p>
+              </div>
+            </div>
+            <!-- Colonne Formulaire -->
+            <div class="col-lg-6 col-md-12">
+              <form>
+                <div class="mb-3">
+                  <label for="name" class="form-label text-dark">Votre Nom</label>
+                  <input type="text" class="form-control" id="name" placeholder="Entrez votre nom">
+                </div>
+                <div class="mb-3">
+                  <label for="email" class="form-label text-dark">Votre Email</label>
+                  <input type="email" class="form-control" id="email" placeholder="Entrez votre email">
+                </div>
+                <div class="mb-3">
+                  <label for="subject" class="form-label text-dark">Sujet</label>
+                  <input type="text" class="form-control" id="subject" placeholder="Entrez le sujet">
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label text-dark">Message</label>
+                  <textarea class="form-control" id="message" rows="4" placeholder="Écrivez votre message"></textarea>
+                </div>
+                <button type="submit" class="btn btn-imBuilder fw-bold">Envoyer le Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- BLoc 3 -->
+    <section class="testimonial-carousel-section py-5 bg-light">
+        <div class="container">
+          <h2 class="text-center fw-bold text-uppercase mb-5 text-imBuilder">Ce Que Disent Nos Clients</h2>
+          <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <!-- Témoignage 1 -->
+              <div class="carousel-item active">
+                <div class="row justify-content-center text-center">
+                  <div class="col-lg-12 col-md-6 mb-3">
+                    <img
+                      src="assets/images/testimonial-1.jpg"
+                      class="rounded-circle img-fluid testimonial-img"
+                      alt="Témoignage de Jean Dupont"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12">
+                    <p class="text-warning fs-1"><i class="bi bi-quote"></i></p>
+                    <p class="testimonial-feedback text-imBuilder">
+                      "IM Builder a livré un travail exceptionnel, transformant notre vision en réalité avec des solutions innovantes et fiables."
+                    </p>
+                    <h5 class="text-warning fw-bold">Jean Dupont</h5>
+                    <p class=" text-imBuilder">Architecte</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Témoignage 2 -->
+              <div class="carousel-item">
+                <div class="row justify-content-center text-center">
+                  <div class="col-lg-12 col-md-6 mb-3">
+                    <img
+                      src="assets/images/testimonial-2.jpg"
+                      class="rounded-circle img-fluid testimonial-img"
+                      alt="Témoignage de Claire Fontaine"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12">
+                    <p class="text-warning fs-1"><i class="bi bi-quote"></i></p>
+                    <p class="testimonial-feedback text-imBuilder">
+                      "Un service de qualité exceptionnelle et une équipe experte. Mon projet a été terminé avec précision et en temps voulu."
+                    </p>
+                    <h5 class="text-warning fw-bold">Claire Fontaine</h5>
+                    <p class="text-imBuilder">Entrepreneur</p>
+                  </div>
+                </div>
+              </div>
+              <!-- Témoignage 3 -->
+              <div class="carousel-item">
+                <div class="row justify-content-center text-center">
+                  <div class="col-lg-12 col-md-6 mb-3">
+                    <img
+                      src="assets/images/testimonial-3.jpg"
+                      class="rounded-circle img-fluid testimonial-img"
+                      alt="Témoignage de Marc Leroy"
+                    />
+                  </div>
+                  <div class="col-lg-12 col-md-12">
+                    <p class="text-warning fs-1"><i class="bi bi-quote"></i></p>
+                    <p class="testimonial-feedback text-imBuilder">
+                      "Des bâtiments solides et durables avec une approche professionnelle. Je recommande vivement IM Builder pour tout projet de construction."
+                    </p>
+                    <h5 class="text-warning fw-bold">Marc Leroy</h5>
+                    <p class="text-imBuilder">Propriétaire</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Contrôles de la navigation -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Précédent</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Suivant</span>
+            </button>
+          </div>
+        </div>
+    </section>
+  
+    <!-- BLoc 4 -->
+    <section>
+        <div class="container py-5">
+          <h2 class="text-center fw-bold mb-4 text-imBuilder">Vous Pouvez Demander</h2>
+          <div class="row">
+            <!-- Colonne gauche -->
+            <div class="col-lg-6 col-md-12">
+              <div class="faq-item mb-3">
+                <div class="faq-question d-flex justify-content-between align-items-center">
+                  <p class="mb-0 fw-bold">Quelles sont les étapes pour démarrer un projet de construction ?</p>
+                  <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    Nous vous accompagnons depuis la planification jusqu'à la réalisation, en intégrant des solutions adaptées à vos besoins spécifiques.
+                  </p>
+                </div>
+              </div>
+              <div class="faq-item mb-3">
+                <div class="faq-question d-flex justify-content-between align-items-center">
+                  <p class="mb-0 fw-bold">Quels matériaux utilisez-vous pour garantir la durabilité ?</p>
+                  <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    Nous utilisons des matériaux de haute qualité certifiés pour garantir la durabilité et la sécurité de vos projets.
+                  </p>
+                </div>
+              </div>
+              <div class="faq-item mb-3">
+                <div class="faq-question d-flex justify-content-between align-items-center">
+                  <p class="mb-0 fw-bold">Proposez-vous des services de rénovation ?</p>
+                  <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    Oui, nous proposons des services complets de rénovation pour redonner vie à vos espaces.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- Colonne droite -->
+            <div class="col-lg-6 col-md-12">
+              <div class="faq-item mb-3">
+                <div class="faq-question d-flex justify-content-between align-items-center">
+                  <p class="mb-0 fw-bold">Comment garantir le respect des délais ?</p>
+                  <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    Nous planifions chaque étape avec précision pour garantir le respect des délais convenus.
+                  </p>
+                </div>
+              </div>
+              <div class="faq-item mb-3">
+                <div class="faq-question d-flex justify-content-between align-items-center">
+                  <p class="mb-0 fw-bold">Proposez-vous des conceptions personnalisées ?</p>
+                  <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    Oui, nous offrons des conceptions sur mesure adaptées à vos besoins et à votre style.
+                  </p>
+                </div>
+              </div>
+              <div class="faq-item mb-3">
+                <div class="faq-question d-flex justify-content-between align-items-center">
+                  <p class="mb-0 fw-bold">Offrez-vous un support après construction ?</p>
+                  <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                  <p>
+                    Absolument ! Nous fournissons un support complet pour garantir la satisfaction de nos clients.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+      
+
+    <!-- Section Footer -->
+    <section style="background-color: #030f27;">
+        <div class="container">
+          <div class="row py-5 text-white">
+            <!-- Colonne 1 : IM BUILDER -->
+            <div class="col-md-3 mb-4">
+                <h5 class="text-warning  mb-3">IM BUILDER</h5>
+                <div class=" mb-3" style="background-color: #fdbe33; height: 3px; width: 10%;"></div>
+                <p>IM Builder est une plateforme innovante dédiée à la construction et au bâtiment. Elle offre des services personnalisés pour les entreprises et les particuliers, allant de la conception architecturale à la rénovation de maisons et à la gestion de projets.</p>
+            </div>
+            <!-- Colonne 2 : pages -->
+            <div class="col-md-3 mb-4">
+              <h5 class="text-warning mb-3">PAGES</h5>
+              <div class=" mb-3" style="background-color: #fdbe33; height: 3px; width: 10%;"></div>
+              <ul class="list-unstyled">
+                <li><a href="index.html" class="text-white text-decoration-none mb-4 footermenu">Accueil</a></li>
+                <li><a href="apropos.html" class="text-white text-decoration-none mb-4 footermenu">A propos</a></li>
+                <li><a href="services.html" class="text-white text-decoration-none mb-4 footermenu">Services</a></li>
+                <li><a href="blog.html" class="text-white text-decoration-none mb-4 footermenu">Blog</a></li>
+                <li><a href="contact.html" class="text-white text-decoration-none mb-4 footermenu">Contact</a></li>
+              </ul>
+            </div>
+            <!-- Colonne 3 : Office Contact -->
+            <div class="col-md-3 mb-4">
+                <h5 class="text-warning  mb-3">Contact</h5>
+                <div class=" mb-3" style="background-color: #fdbe33; height: 3px; width: 10%;"></div>
+                <p ><i class="bi bi-geo-alt-fill"></i> Hell-Ville, Nosy-Be, DIANA, MADAGASCAR</p>
+                <p><i class="bi bi-telephone-fill"></i> +261 (32) 00 000 000</p>
+                <p><i class="bi bi-envelope-fill"></i> info@islandmanager.com</p>
+                <div class="d-flex gap-2">
+                  <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+                  <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                  <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+                  <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                </div>
+            </div>
+            <!-- Colonne 4 : News letter -->
+            <div class="col-md-3 mb-4">
+                <h5 class="text-warning mb-3">News letter</h5>
+                <div class=" mb-3" style="background-color: #fdbe33; height: 3px; width: 10%;"></div>
+                <form>
+                    <div class="input-group">
+                      <input type="email" class="form-control" placeholder="Email here" aria-label="Email">
+                      <button class="btn btn-warning" type="submit">Envoyer</button>
+                    </div>
+                </form>
+            </div>
+          </div>
+          <!-- Footer Bottom -->
+          <div class="row text-center text-white py-3">
+            <div class="col-12">
+              <p class="mb-0">© 2024 IM BUILDER. Tous droits réservés. Conception et développement par <a href="#" class="text-decoration-none text-white text-uppercase"> Island Manager.</a></p>
+            </div>
+          </div>
+        </div>
+    </section>
+      
+    <!-- Liens BOOTSRAP JS -->
+    <script src="assets/bootstrap/js/bootstrap.bundle.js"></script>  
+
+    <!-- Script d'animation BLoc 4 -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+          const faqItems = document.querySelectorAll(".faq-item");
+  
+          faqItems.forEach(item => {
+            item.querySelector(".faq-question").addEventListener("click", () => {
+              item.classList.toggle("active");
+            });
+          });
+        });
+    </script>
+       
+</body>
+</html>
